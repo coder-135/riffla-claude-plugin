@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "riffla": {
+      "type": "http",
+      "url": "https://api.riffla.com/api/v1/mcp"
+    }
+  }
+}

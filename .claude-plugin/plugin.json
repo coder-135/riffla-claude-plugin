@@ -1,0 +1,12 @@
+{
+  "name": "riffla",
+  "displayName": "Riffla",
+  "version": "1.1.0",
+  "description": "Find prospects, check who your team already contacted, draft LinkedIn and email outreach in your own voice, write and schedule LinkedIn posts you approve, and run sequences from your Riffla workspace.",
+  "author": { "name": "Riffla", "email": "support@riffla.com", "url": "https://riffla.com" },
+  "homepage": "https://riffla.com/connect/claude",
+  "privacyPolicyUrl": "https://riffla.com/privacy",
+  "repository": "https://github.com/coder-135/riffla-claude-plugin",
+  "license": "MIT",
+  "keywords": ["sales", "recruiting", "outreach", "prospecting", "leads", "linkedin", "email", "mcp"]
+}
