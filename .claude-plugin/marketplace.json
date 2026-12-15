@@ -1,0 +1,11 @@
+{
+  "name": "riffla",
+  "owner": { "name": "Riffla", "email": "support@riffla.com", "url": "https://riffla.com" },
+  "plugins": [
+    {
+      "name": "riffla",
+      "source": "./",
+      "description": "Find prospects, check who your team already contacted, draft LinkedIn and email outreach in your own voice, write and schedule LinkedIn posts you approve, and run sequences from your Riffla workspace."
+    }
+  ]
+}

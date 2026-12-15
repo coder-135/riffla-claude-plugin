@@ -12,9 +12,20 @@ Riffla is an outreach workspace for sales and recruiting teams. This plugin conn
 - **Run sequences**: add leads to a sequence you designed in Riffla, read replies, record outcomes and see what works.
 - **Signals**: see which watched companies are worth contacting now, and why, with the quote that proves it.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add coder-135/riffla-claude-plugin
+/plugin install riffla@riffla
+```
+
+In Claude on the web or desktop, you can also add Riffla by hand as a custom connector with the URL `https://api.riffla.com/api/v1/mcp` (Customize, Connectors, Add custom connector), then sign in and press **Allow**.
+
 ## Use it
 
-Install the plugin, open its **Connectors** tab and connect Riffla: you sign in to your Riffla account and press **Allow**. Then ask Claude things like:
+Open the plugin's **Connectors** tab and connect Riffla: you sign in to your Riffla account and press **Allow**. Then ask Claude things like:
 
 - "Find 10 SAP FICO consultants in Munich and check whether anyone on my team has contacted them."
 - "What do we say when a candidate asks about salary? Answer from our Company Brain."
